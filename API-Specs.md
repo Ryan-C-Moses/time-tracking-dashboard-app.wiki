@@ -1,4 +1,4 @@
-# Example Endpoints
+## Endpoints
 
 🟣 `GET /api/user/summary`
 * Purpose: Fetch a user’s time tracking summary
